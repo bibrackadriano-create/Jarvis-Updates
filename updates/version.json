@@ -1,13 +1,13 @@
 {
-  "version": "1.3",
-  "versionCode": 4,
+  "version": "1.4",
+  "versionCode": 5,
   "changes": [
-    "Natürlichere deutsche Stimme statt Roboter-Stimme",
-    "Beste verfügbare deutsche Browser-Stimme wird automatisch gewählt",
-    "Stimme, Geschwindigkeit und Tonhöhe im Programm einstellbar, mit Probe-Satz",
-    "Satzpausen sowie verständliche Zahlen, Daten und Uhrzeiten",
-    "Auswahl bleibt lokal gespeichert, Daten und Addons bleiben erhalten"
+    "Neu: angenehme ElevenLabs-Stimme statt Roboter-Stimme",
+    "Browser-Stimme oder ElevenLabs-Stimme in den Einstellungen wählbar",
+    "Deutsche ElevenLabs-Stimmen laden, Geschwindigkeit und Stabilität einstellen, Probe-Satz anhören",
+    "Kontingent wird angezeigt, bei Fehler oder leerem Kontingent Browser-Stimme als Ersatz",
+    "Schlüssel bleibt nur lokal auf deinem PC und kommt nie ins GitHub-Update"
   ],
   "zipUrl": "https://raw.githubusercontent.com/bibrackadriano-create/Jarvis-Updates/main/Jarvis.zip",
-  "sha256": "03c6f403c842dc45c417ae33890de5a3a8d137d9905b160410f3c524d27f2440"
+  "sha256": "604310bb5b3a3ddf68141c2c7b10277233ca1f680ccb3a5acc65f2ced3a77fdf"
 }
