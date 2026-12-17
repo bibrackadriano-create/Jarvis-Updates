@@ -1,13 +1,13 @@
 {
-  "version": "1.2",
-  "versionCode": 3,
+  "version": "1.3",
+  "versionCode": 4,
   "changes": [
-    "Neu: Updates direkt im Programm wie bei FindMe, große Update-Kachel oben",
-    "Nach Updates suchen und Jetzt aktualisieren per Knopf, ohne neue ZIP herunterzuladen",
-    "Benachrichtigung bei neuer Version, nur einmal pro Version, abschaltbar",
-    "Daten, Addons, Notizen und Erinnerungen bleiben bei jedem Update erhalten",
-    "Sicherheit: nur festes GitHub-Repository Jarvis-Updates, SHA-256-Prüfung"
+    "Natürlichere deutsche Stimme statt Roboter-Stimme",
+    "Beste verfügbare deutsche Browser-Stimme wird automatisch gewählt",
+    "Stimme, Geschwindigkeit und Tonhöhe im Programm einstellbar, mit Probe-Satz",
+    "Satzpausen sowie verständliche Zahlen, Daten und Uhrzeiten",
+    "Auswahl bleibt lokal gespeichert, Daten und Addons bleiben erhalten"
   ],
   "zipUrl": "https://raw.githubusercontent.com/bibrackadriano-create/Jarvis-Updates/main/Jarvis.zip",
-  "sha256": "4c8c507f171e11a58016fcf10c7d8ecf6a1d075329c96c7a06d8cb0401e1011d"
+  "sha256": "03c6f403c842dc45c417ae33890de5a3a8d137d9905b160410f3c524d27f2440"
 }
