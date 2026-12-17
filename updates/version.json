@@ -1,13 +1,12 @@
 {
-  "version": "1.5",
-  "versionCode": 6,
+  "version": "1.5.1",
+  "versionCode": 7,
   "changes": [
-    "Neu: Hauptseite ist nur noch Chat auf einem Bildschirm, ohne Scrollen",
-    "Addons, Stimme, Updates und Einstellungen liegen in eigenen Reitern unten",
-    "Neues Update zeigt nur ein kleines Zeichen am Updates-Reiter",
+    "Behoben: Update von Version 1.3 funktioniert wieder (Fehler „nicht erlaubte Datei“ behoben)",
+    "Enthält alles aus 1.4 und 1.5: ElevenLabs-Stimme, Hauptseite nur Chat ohne Scrollen, Reiter für Addons/Stimme/Updates/Einstellungen",
     "Dunkelrot-schwarzes Design mit Glas-Karten und rotem Schimmer",
-    "Größere Schrift in den Einstellungen, Chat bleibt auf einem Bildschirm"
+    "Daten, Addons, Notizen, Erinnerungen und ElevenLabs-Schlüssel bleiben erhalten"
   ],
   "zipUrl": "https://raw.githubusercontent.com/bibrackadriano-create/Jarvis-Updates/main/Jarvis.zip",
-  "sha256": "700d9c678d0186f98f3aa62020f4972f53a853a10b480eef8177997a815584d6"
+  "sha256": "ed19ca4c8db98bc938b1315ed78290454f7600dd94d28a5709645af1f476096f"
 }
