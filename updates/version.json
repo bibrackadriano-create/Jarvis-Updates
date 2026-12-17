@@ -1,13 +1,13 @@
 {
-  "version": "3.1",
-  "versionCode": 13,
+  "version": "3.2",
+  "versionCode": 14,
   "changes": [
-    "Design stark nach den zwei Videos: fast schwarz, dünne Linien, dichte Command-Center-Panels, Gehirn links, Graphen und Zahlen",
-    "Echte animierte 3D-Erde mit Kontinenten, Atmosphäre, Satelliten-Orbits und pulsierendem Marker – Jarvis steuert Drehung und Zoom",
-    "Fast alle Orte: „Zeig mir Paris/Berlin/München/Grimersum/Norden/KVHS Norden“, Länder, Bundesländer, Städte, Dörfer, Sehenswürdigkeiten und öffentliche Adressen mit Info, Wetter und Nachrichten",
-    "Innerhalb Deutschlands genauerer Zoom, Straßen über OpenStreetMap; keine privaten Adressen erfinden",
-    "Handy-App bleibt zuletzt und wartet; Daten, Addons, Notizen, Erinnerungen und Schlüssel bleiben erhalten"
+    "Schrift- und Übersichts-Fix wie Standbilder aus dem ersten Video: lesbare Schrift, nichts abgeschnitten, Zahlen deutsch formatiert, Marktgraph mit Achsen",
+    "Echte Satelliten-Erde: dreht zum Ort und zoomt bis Land, Stadt und Straße mit echten Satellitenbildern (online, Browser-Cache; offline Landmaske)",
+    "Sparsam beim Zocken: Animationen pausieren bei geschlossenem Fenster, Spar-/Spiele-Modus, Update-Prüfung höchstens alle 6 Stunden",
+    "Browser-Test bleibt, Desktop-/Startmenü-Verknüpfung mit Symbol, Hintergrundstart; Installer-Vorbereitung ehrlich ohne signierte .exe",
+    "Daten, Addons, Notizen, Erinnerungen und Schlüssel bleiben erhalten; Handy-App kommt zuletzt"
   ],
   "zipUrl": "https://raw.githubusercontent.com/bibrackadriano-create/Jarvis-Updates/main/Jarvis.zip",
-  "sha256": "e0b563737547d1970e5fe003b8dad8bed49da33a70b8217f4bebb5063282a614"
+  "sha256": "c23669e018d75eb9e0559460fe5e630f7ea055c7152fa83d44d80b15f936148d"
 }
