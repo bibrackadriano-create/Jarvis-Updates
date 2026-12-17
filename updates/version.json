@@ -1,0 +1,13 @@
+{
+  "version": "1.2",
+  "versionCode": 3,
+  "changes": [
+    "Neu: Updates direkt im Programm wie bei FindMe, große Update-Kachel oben",
+    "Nach Updates suchen und Jetzt aktualisieren per Knopf, ohne neue ZIP herunterzuladen",
+    "Benachrichtigung bei neuer Version, nur einmal pro Version, abschaltbar",
+    "Daten, Addons, Notizen und Erinnerungen bleiben bei jedem Update erhalten",
+    "Sicherheit: nur festes GitHub-Repository Jarvis-Updates, SHA-256-Prüfung"
+  ],
+  "zipUrl": "https://raw.githubusercontent.com/bibrackadriano-create/Jarvis-Updates/main/Jarvis.zip",
+  "sha256": "4c8c507f171e11a58016fcf10c7d8ecf6a1d075329c96c7a06d8cb0401e1011d"
+}
