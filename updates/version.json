@@ -1,13 +1,13 @@
 {
-  "version": "2.2",
-  "versionCode": 11,
+  "version": "3.0",
+  "versionCode": 12,
   "changes": [
-    "Zweite Nachprüfung: Wecker, E-Mail-Entwurf und Morgen-Erinnerung behoben",
-    "Passwörter werden nicht gespeichert oder vorgelesen, Schließen und Screenshot an Gemini nur mit Bestätigung",
-    "Addon-Sandbox und Rechte weiter gehärtet, Erlaubnis fail-closed auf Aus",
-    "STOPP schließt Bestätigungen, eigene Jarvis-Dialoge, Morgen-Start-Knopf",
-    "Daten, Addons, Notizen, Erinnerungen und Schlüssel bleiben erhalten"
+    "Geheimdienst-Zentrale wie im Video: Gehirn-Netzwerk, Welt-Globus mit Länder-Nachrichten, Märkte mit Graphen, Pipeline mit deinen Zahlen",
+    "Lagebericht per Stimme: Nachrichten, Wetter, Märkte, PC und Erinnerungen",
+    "Anruf-Modus mit Boss-Anrede, Regeln, Entspannungs-Modus; Taxi/Kaffee nur vorbereiten, nie ohne Bestätigung bestellen",
+    "Handy-Begleitung erste Ansicht mit Annehmen/Ablehnen und Kopplungs-Code; echte Android-App mit Firebase ist der nächste Schritt",
+    "Öffentliche Quellen, ehrlicher Offline-Modus, Daten/Addons/Schlüssel bleiben erhalten"
   ],
   "zipUrl": "https://raw.githubusercontent.com/bibrackadriano-create/Jarvis-Updates/main/Jarvis.zip",
-  "sha256": "e4bbf30ffb50d5d841b68d7f2d23b457e8183ab31c852d88d70f04db793f701e"
+  "sha256": "4b68ff18218d6830c64c2140c90725d757b93007035001cf9cd10dccf8caafcf"
 }
