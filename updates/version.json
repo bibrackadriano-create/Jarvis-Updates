@@ -1,13 +1,13 @@
 {
-  "version": "1.6",
-  "versionCode": 8,
+  "version": "2.0",
+  "versionCode": 9,
   "changes": [
-    "Eigenes Jarvis-Fenster per Doppelklick auf START-Jarvis.bat – kein Browser und kein schwarzes Fenster mehr",
-    "Läuft Jarvis schon, öffnet der Doppelklick nur das Fenster. Kein zweiter Start und kein Fehler „Adresse schon benutzt“",
-    "Neuer Knopf „Jarvis beenden“ in den Einstellungen, mit Bestätigung. Danach einfach per Doppelklick wieder starten",
-    "Ehrlich: Es ist ein eigenes App-Fenster (Opera, sonst Edge), keine installierte .exe",
-    "Daten, Addons, Notizen, Erinnerungen und ElevenLabs-Schlüssel bleiben erhalten"
+    "Echtes Gespräch mit Gemini (kostenlos möglich): Schlüssel nur lokal eintragen, Modell wählbar, Befehle im Satz, Rückfragen, Fallback ohne Schlüssel",
+    "PC-Steuerung nur mit Erlaubnis-Stufen Aus/Normal/Mehr, jederzeit entziehbar. Mehr: Maus, Tastatur, Bildschirmfoto",
+    "Großer STOPP-Knopf immer sichtbar, „Jarvis, stopp“ und Strg+Umschalt+S brechen alles ab, Aktionsverlauf zeigt gestoppt/blockiert",
+    "Modi: Morgen-Start, Spiele-Modus, Fokus-Modus. Werkzeuge-Reiter mit Tagesübersicht, PC-Gesundheit, Spiele-Bibliothek, Rechner, Timer, Passwort-Generator, QR-Code, Backup und mehr",
+    "Gefährliche Aktionen nie automatisch, Passwörter nie, Schlüssel nie im Update. Daten, Addons und ElevenLabs-Stimme bleiben erhalten"
   ],
   "zipUrl": "https://raw.githubusercontent.com/bibrackadriano-create/Jarvis-Updates/main/Jarvis.zip",
-  "sha256": "919bb5c986b1d4030c6eadb5f1fe18e9e5c0038704ca0c7bfe1ce38555880ae0"
+  "sha256": "19ef58af637e68186650017a344fd51fcd78f895f88207bb8300266c8724dfb5"
 }
