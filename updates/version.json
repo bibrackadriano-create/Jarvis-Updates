@@ -1,13 +1,13 @@
 {
-  "version": "1.4",
-  "versionCode": 5,
+  "version": "1.5",
+  "versionCode": 6,
   "changes": [
-    "Neu: angenehme ElevenLabs-Stimme statt Roboter-Stimme",
-    "Browser-Stimme oder ElevenLabs-Stimme in den Einstellungen wählbar",
-    "Deutsche ElevenLabs-Stimmen laden, Geschwindigkeit und Stabilität einstellen, Probe-Satz anhören",
-    "Kontingent wird angezeigt, bei Fehler oder leerem Kontingent Browser-Stimme als Ersatz",
-    "Schlüssel bleibt nur lokal auf deinem PC und kommt nie ins GitHub-Update"
+    "Neu: Hauptseite ist nur noch Chat auf einem Bildschirm, ohne Scrollen",
+    "Addons, Stimme, Updates und Einstellungen liegen in eigenen Reitern unten",
+    "Neues Update zeigt nur ein kleines Zeichen am Updates-Reiter",
+    "Dunkelrot-schwarzes Design mit Glas-Karten und rotem Schimmer",
+    "Größere Schrift in den Einstellungen, Chat bleibt auf einem Bildschirm"
   ],
   "zipUrl": "https://raw.githubusercontent.com/bibrackadriano-create/Jarvis-Updates/main/Jarvis.zip",
-  "sha256": "604310bb5b3a3ddf68141c2c7b10277233ca1f680ccb3a5acc65f2ced3a77fdf"
+  "sha256": "700d9c678d0186f98f3aa62020f4972f53a853a10b480eef8177997a815584d6"
 }
