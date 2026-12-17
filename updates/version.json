@@ -1,13 +1,13 @@
 {
-  "version": "3.0",
-  "versionCode": 12,
+  "version": "3.1",
+  "versionCode": 13,
   "changes": [
-    "Geheimdienst-Zentrale wie im Video: Gehirn-Netzwerk, Welt-Globus mit Länder-Nachrichten, Märkte mit Graphen, Pipeline mit deinen Zahlen",
-    "Lagebericht per Stimme: Nachrichten, Wetter, Märkte, PC und Erinnerungen",
-    "Anruf-Modus mit Boss-Anrede, Regeln, Entspannungs-Modus; Taxi/Kaffee nur vorbereiten, nie ohne Bestätigung bestellen",
-    "Handy-Begleitung erste Ansicht mit Annehmen/Ablehnen und Kopplungs-Code; echte Android-App mit Firebase ist der nächste Schritt",
-    "Öffentliche Quellen, ehrlicher Offline-Modus, Daten/Addons/Schlüssel bleiben erhalten"
+    "Design stark nach den zwei Videos: fast schwarz, dünne Linien, dichte Command-Center-Panels, Gehirn links, Graphen und Zahlen",
+    "Echte animierte 3D-Erde mit Kontinenten, Atmosphäre, Satelliten-Orbits und pulsierendem Marker – Jarvis steuert Drehung und Zoom",
+    "Fast alle Orte: „Zeig mir Paris/Berlin/München/Grimersum/Norden/KVHS Norden“, Länder, Bundesländer, Städte, Dörfer, Sehenswürdigkeiten und öffentliche Adressen mit Info, Wetter und Nachrichten",
+    "Innerhalb Deutschlands genauerer Zoom, Straßen über OpenStreetMap; keine privaten Adressen erfinden",
+    "Handy-App bleibt zuletzt und wartet; Daten, Addons, Notizen, Erinnerungen und Schlüssel bleiben erhalten"
   ],
   "zipUrl": "https://raw.githubusercontent.com/bibrackadriano-create/Jarvis-Updates/main/Jarvis.zip",
-  "sha256": "4b68ff18218d6830c64c2140c90725d757b93007035001cf9cd10dccf8caafcf"
+  "sha256": "e0b563737547d1970e5fe003b8dad8bed49da33a70b8217f4bebb5063282a614"
 }
